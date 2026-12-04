@@ -14,7 +14,7 @@
 
 **Step 3: Run the Project**
 1. Copy `oddhaboshay/` folder to `htdocs/` (XAMPP) or `www/` (WAMP)
-2. Open: http://localhost/oddhaboshay/landpage.php
+2. Open: http://localhost/oddhaboshay/landingpage.php
 
 ---
 
